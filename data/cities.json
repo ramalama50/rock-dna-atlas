@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": "mississippi-delta",
+    "name": "Mississippi Delta",
+    "country": "USA",
+    "importance": "デルタ・ブルース発祥地",
+    "genres": [
+      "Delta Blues"
+    ]
+  },
+  {
+    "id": "chicago",
+    "name": "Chicago",
+    "country": "USA",
+    "importance": "シカゴ・ブルース発祥地",
+    "genres": [
+      "Chicago Blues",
+      "Electric Blues"
+    ]
+  },
+  {
+    "id": "memphis",
+    "name": "Memphis",
+    "country": "USA",
+    "importance": "ロックンロールとロカビリーの中心地",
+    "genres": [
+      "Rockabilly",
+      "Rock and Roll"
+    ]
+  }
+]
