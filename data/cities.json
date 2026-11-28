@@ -1,31 +1,31 @@
 [
   {
     "id": "mississippi-delta",
-    "name": "Mississippi Delta",
-    "country": "USA",
+    "name": "ミシシッピ・デルタ",
+    "country": "アメリカ合衆国",
     "importance": "デルタ・ブルース発祥地",
     "genres": [
-      "Delta Blues"
+      "デルタ・ブルース"
     ]
   },
   {
     "id": "chicago",
-    "name": "Chicago",
-    "country": "USA",
+    "name": "シカゴ",
+    "country": "アメリカ合衆国",
     "importance": "シカゴ・ブルース発祥地",
     "genres": [
-      "Chicago Blues",
-      "Electric Blues"
+      "シカゴ・ブルース",
+      "エレクトリック・ブルース"
     ]
   },
   {
     "id": "memphis",
-    "name": "Memphis",
-    "country": "USA",
+    "name": "メンフィス",
+    "country": "アメリカ合衆国",
     "importance": "ロックンロールとロカビリーの中心地",
     "genres": [
-      "Rockabilly",
-      "Rock and Roll"
+      "ロカビリー",
+      "ロックンロール"
     ]
   }
 ]
